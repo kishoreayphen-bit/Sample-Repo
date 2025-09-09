@@ -1,0 +1,4 @@
+:root {
+  --radius: 12px;
+}
+.muted { color: var(--muted); }
